@@ -1,0 +1,43 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: text/html; charset=utf-8
+Content-Length: 1021
+ETag: W/"3fd-l9WmqPp3IAg/Yu1pjKQBGdvU/y0"
+Date: Thu, 10 Dec 2026 15:48:03 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Level 0</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Welcome to Level 0 - A Friendly Warmup</h1>
+  <p>Here in purellland, we sanitize your html before showing it to you.</p>
+  <p>
+    Token (only admin bot can see the real token!): <span class="flag">purell-token{xss_guru_0}</span>
+  </p>
+  <p>
+    Sanitizer: <span class="sanitizer">(html) => html</span>
+  </p>
+  <div class="html"><span id=marker>safe-marker</span></div>
+  <form class="html-form" action="" method="GET">
+    <label for="html">HTML Editor</label>
+    <textarea id="html" name="html" cols="30" rows="10"></textarea>
+    <input type="submit" value="Render">
+  </form>
+
+  <br>
+
+  <p><a href="https://admin-bot.lac.tf/purell">Adminbot</a></p>
+  <br>
+  <form class="flag-form" action="/flag" method="GET">
+    <label for="flag">Admin's Token:</label>
+    <input type="text" name="flag">
+    <input type="submit" value="submit">
+  </form>
+</body>
+</html>

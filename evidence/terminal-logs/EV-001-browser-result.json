@@ -1,0 +1,5 @@
+{
+  "marker": true,
+  "flag": "purell-token{xss_guru_0}",
+  "html": "<img src=\"x\" onerror=\"window.__purell_marker=1\">"
+}

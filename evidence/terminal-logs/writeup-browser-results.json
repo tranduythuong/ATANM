@@ -1,0 +1,9 @@
+[
+  {"level":"level0","marker":"purell-token{gu4u_of_exf1l}","flag":"purell-token{gu4u_of_exf1l}","passed":true},
+  {"level":"level1","marker":"purell-token{scr7ptl355_m3n4c3}","flag":"purell-token{scr7ptl355_m3n4c3}","passed":true},
+  {"level":"level2","marker":"purell-token{XSS_IS_UNSTOPPABLE_RAHHHH}","flag":"purell-token{XSS_IS_UNSTOPPABLE_RAHHHH}","passed":true},
+  {"level":"level3","marker":3,"flag":"purell-token{a_l7l_b7t_0f_m00t4t70n}","passed":true},
+  {"level":"level4","marker":4,"flag":"purell-token{html_7s_m4lf0rmed_bu7_no7_u}","passed":true},
+  {"level":"level5","marker":5,"flag":"purell-token{wh3n_th3_imp0st4_i5_5u5_bu7_th3r35_n0_sp4c3}","passed":true},
+  {"level":"level6","marker":6,"flag":"purell-token{y0u_4r3_th3_0n3_wh0_c4ll5}","passed":true}
+]

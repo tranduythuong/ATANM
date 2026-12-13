@@ -1,0 +1,44 @@
+{
+  "real_flags": [
+    {
+      "http_status": 200,
+      "flag": "purell-token{gu4u_of_exf1l}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 1: <span class=\"flag\">lactf{1_4m_z3_</span></p>\n  <p>Proceed to the <a href=\"/level/no-scr7pt-owo\">next level</a>.</p>\n</body>\n</html>\n"
+    },
+    {
+      "http_status": 200,
+      "flag": "purell-token{scr7ptl355_m3n4c3}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 2: <span class=\"flag\">b3s7_x40ss_</span></p>\n  <p>Proceed to the <a href=\"/level/no-more-xss\">next level</a>.</p>\n</body>\n</html>\n"
+    },
+    {
+      "http_status": 200,
+      "flag": "purell-token{XSS_IS_UNSTOPPABLE_RAHHHH}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 3: <span class=\"flag\">h4nd_g34m_</span></p>\n  <p>Proceed to the <a href=\"/level/tricky-lil-hacker\">next level</a>.</p>\n</body>\n</html>\n"
+    },
+    {
+      "http_status": 200,
+      "flag": "purell-token{a_l7l_b7t_0f_m00t4t70n}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 4: <span class=\"flag\">4cr0ss_411_t1m3</span></p>\n  <p>Proceed to the <a href=\"/level/sneeki-breeki\">next level</a>.</p>\n</body>\n</html>\n"
+    },
+    {
+      "http_status": 200,
+      "flag": "purell-token{html_7s_m4lf0rmed_bu7_no7_u}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 5: <span class=\"flag\">_4nd_z_</span></p>\n  <p>Proceed to the <a href=\"/level/spaceless\">next level</a>.</p>\n</body>\n</html>\n"
+    },
+    {
+      "http_status": 200,
+      "flag": "purell-token{wh3n_th3_imp0st4_i5_5u5_bu7_th3r35_n0_sp4c3}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 6: <span class=\"flag\">un1v3rs3</span></p>\n  <p>Proceed to the <a href=\"/level/parentheless\">next level</a>.</p>\n</body>\n</html>\n"
+    },
+    {
+      "http_status": 200,
+      "flag": "purell-token{y0u_4r3_th3_0n3_wh0_c4ll5}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Correct Token!</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n</head>\n<body>\n  <h1>Correct Token</h1>\n  <p>Congrats on the correct token wowzers poggers.</p>\n  <p>Flag part 7: <span class=\"flag\">_1nf3c71ng_3v34y_1}</span></p>\n  <p>Proceed to the <a href=\"/level/end\">next level</a>.</p>\n</body>\n</html>\n"
+    }
+  ],
+  "testing_token": {
+    "http_status": 200,
+    "flag": "purell-token{xss_guru_0}",
+    "body": "You seem to have submitted the testing token, please send a link to the admin bot and submit the real token instead"
+  }
+}

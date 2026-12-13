@@ -1,0 +1,5 @@
+Docker Desktop / Engine: Docker version 29.10.1, build c48360f
+Docker Compose: Docker Compose version v5.8.1
+Base image: node:22-bookworm-slim
+Express: 4.21.2
+cookie-parser: 1.4.7

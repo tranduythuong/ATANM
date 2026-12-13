@@ -1,0 +1,7 @@
+Level 0: marker token thật gu4u_of_exf1l
+Level 1: marker token thật scr7ptl355_m3n4c3
+Level 2: marker token thật XSS_IS_UNSTOPPABLE_RAHHHH
+Level 3: marker = 3
+Level 4: marker = 4
+Level 5: marker = 5
+Level 6: marker = 6
